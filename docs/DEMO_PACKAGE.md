@@ -14,7 +14,7 @@ This document is the working demo package for World-Cup-Portaldot-Copilot. It is
 | Hosted dev-chain contract path | `ws://portaldot.maxfugui.top/ws` running `substrate-contracts-node 0.42.0-f209befc88c` |
 | Dev-chain evidence | `docs/evidence/portaldot-devchain-proof.json` |
 | Live Dapp | http://portaldot.maxfugui.top/ |
-| Demo video | To be filled before final submission |
+| Demo video | https://youtu.be/bAmS8vHng1c |
 
 Video script:
 

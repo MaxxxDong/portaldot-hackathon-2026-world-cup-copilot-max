@@ -103,7 +103,7 @@ Full JSON evidence: `docs/evidence/portaldot-devchain-proof.json`.
 | Item | Link |
 | --- | --- |
 | Live Dapp | http://portaldot.maxfugui.top/ |
-| Demo Video | To be filled before final submission |
+| Demo Video | https://youtu.be/bAmS8vHng1c |
 | Repository | https://github.com/MaxxxDong/portaldot-hackathon-2026-world-cup-copilot-max |
 
 ## Demo Scene Description
