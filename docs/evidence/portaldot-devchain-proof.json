@@ -1,0 +1,361 @@
+{
+  "project": "World-Cup-Portaldot-Copilot",
+  "generatedAt": "2026-05-29T05:22:19.368Z",
+  "rpc": {
+    "websocket": "ws://portaldot.maxfugui.top/ws",
+    "chain": "Development",
+    "nodeName": "Substrate Contracts Node",
+    "nodeVersion": "0.42.0-f209befc88c",
+    "properties": {
+      "isEthereum": false,
+      "ss58Format": null,
+      "tokenDecimals": null,
+      "tokenSymbol": null
+    },
+    "startBestBlock": "0",
+    "endBestBlock": "3"
+  },
+  "accounts": {
+    "deployer": {
+      "role": "Alice / market owner",
+      "address": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY"
+    },
+    "supporter": {
+      "role": "Bob / TeamA supporter",
+      "address": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty"
+    }
+  },
+  "contract": {
+    "artifact": "contracts/world_cup_tri_market/target/ink/world_cup_tri_market.contract",
+    "language": "ink! 5.1.1",
+    "compiler": "rustc 1.91.1",
+    "hash": "0x6376fd920b780476eba096d48a6d396bc615d2b8e4ad62f56e821408b0e21ca8",
+    "contractAddress": "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+    "constructorSelector": "0x9bae9d5e",
+    "deploymentSalt": "0x776f726c642d6375702d31373830303332313336323137"
+  },
+  "demoMarket": {
+    "id": 1,
+    "matchId": "wc-2026-001-mex-rsa-ms",
+    "teamA": "Mexico",
+    "teamB": "South Africa",
+    "kickoffMs": 1781203200000,
+    "closeTimeMs": 1781202900000,
+    "supportOutcome": "TeamA",
+    "supportAmountBaseUnits": "1000000000000"
+  },
+  "transactions": {
+    "deployment": {
+      "label": "deploy world_cup_tri_market",
+      "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+      "txHash": "0xe3bf1f2a217e16ea862a4783de4f9942b46421c3ecf17215236d44995071c389",
+      "blockHash": "0x47657429dabaf32b19411ae55a8295a7d8e97870a8520c3df8705163df6b26dc",
+      "status": "InBlock",
+      "fee": {
+        "who": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+        "actualFee": "1838354893",
+        "tip": "0"
+      },
+      "events": [
+        {
+          "section": "balances",
+          "method": "Withdraw",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "501,661,147,779"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "CodeStored",
+          "data": [
+            "0x6376fd920b780476eba096d48a6d396bc615d2b8e4ad62f56e821408b0e21ca8",
+            "239,215,000,000",
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY"
+          ]
+        },
+        {
+          "section": "system",
+          "method": "NewAccount",
+          "data": [
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9"
+          ]
+        },
+        {
+          "section": "balances",
+          "method": "Endowed",
+          "data": [
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "1,000,000,000"
+          ]
+        },
+        {
+          "section": "balances",
+          "method": "Transfer",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "1,000,000,000"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "Instantiated",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "StorageDepositTransferredAndHeld",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "100,610,000,000"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "StorageDepositTransferredAndHeld",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "100,180,000,000"
+          ]
+        },
+        {
+          "section": "balances",
+          "method": "Deposit",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "499,822,792,886"
+          ]
+        },
+        {
+          "section": "transactionPayment",
+          "method": "TransactionFeePaid",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "1,838,354,893",
+            "0"
+          ]
+        },
+        {
+          "section": "system",
+          "method": "ExtrinsicSuccess",
+          "data": [
+            {
+              "weight": {
+                "refTime": "1,838,346,963",
+                "proofSize": "16,521"
+              },
+              "class": "Normal",
+              "paysFee": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    "createMarket": {
+      "label": "create demo match market",
+      "signer": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+      "txHash": "0x4176dd45e6523dab1df2377e6da84f6668acbc2bef23430b96ce825e60828a18",
+      "blockHash": "0x6a4fc3c704dd815d243d6ab5bb5a538aae2397a8710e919997962552e4dd5111",
+      "status": "InBlock",
+      "fee": {
+        "who": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+        "actualFee": "1255774585",
+        "tip": "0"
+      },
+      "events": [
+        {
+          "section": "balances",
+          "method": "Withdraw",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "500,616,317,586"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "Called",
+          "data": [
+            {
+              "Signed": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY"
+            },
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "StorageDepositTransferredAndHeld",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "200,645,000,000"
+          ]
+        },
+        {
+          "section": "balances",
+          "method": "Deposit",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "499,360,543,001"
+          ]
+        },
+        {
+          "section": "transactionPayment",
+          "method": "TransactionFeePaid",
+          "data": [
+            "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+            "1,255,774,585",
+            "0"
+          ]
+        },
+        {
+          "section": "system",
+          "method": "ExtrinsicSuccess",
+          "data": [
+            {
+              "weight": {
+                "refTime": "1,255,795,802",
+                "proofSize": "53,178"
+              },
+              "class": "Normal",
+              "paysFee": "Yes"
+            }
+          ]
+        }
+      ]
+    },
+    "supportTeamA": {
+      "label": "support TeamA from Bob",
+      "signer": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+      "txHash": "0xd8ad83117462e17b1020a8c5801133a3367ded4fe741c3d6c8cfa2245660d0c7",
+      "blockHash": "0xe3b4c5ce88f00da6beeda436949743898c00ecb5bd7daf9ea341e93198518412",
+      "status": "InBlock",
+      "fee": {
+        "who": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+        "actualFee": "1456031776",
+        "tip": "0"
+      },
+      "events": [
+        {
+          "section": "balances",
+          "method": "Withdraw",
+          "data": [
+            "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+            "500,606,964,502"
+          ]
+        },
+        {
+          "section": "balances",
+          "method": "Transfer",
+          "data": [
+            "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "1,000,000,000,000"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "Called",
+          "data": [
+            {
+              "Signed": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty"
+            },
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9"
+          ]
+        },
+        {
+          "section": "contracts",
+          "method": "StorageDepositTransferredAndHeld",
+          "data": [
+            "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+            "5EkRCoW33vJ4yh6nn11o9sC7htAtos4bcBmzQGv4Qy5bjGn9",
+            "100,080,000,000"
+          ]
+        },
+        {
+          "section": "balances",
+          "method": "Deposit",
+          "data": [
+            "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+            "499,150,932,726"
+          ]
+        },
+        {
+          "section": "transactionPayment",
+          "method": "TransactionFeePaid",
+          "data": [
+            "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+            "1,456,031,776",
+            "0"
+          ]
+        },
+        {
+          "section": "system",
+          "method": "ExtrinsicSuccess",
+          "data": [
+            {
+              "weight": {
+                "refTime": "1,456,081,988",
+                "proofSize": "84,145"
+              },
+              "class": "Normal",
+              "paysFee": "Yes"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reads": {
+    "marketAfterCreate": {
+      "ok": true,
+      "error": null,
+      "output": {
+        "Ok": {
+          "id": "1",
+          "matchId": "wc-2026-001-mex-rsa-ms",
+          "teamA": "Mexico",
+          "teamB": "South Africa",
+          "kickoff": "1,781,203,200,000",
+          "closeTime": "1,781,202,900,000",
+          "status": "Open",
+          "resolvedOutcome": "Void"
+        }
+      }
+    },
+    "poolsBeforeSupport": {
+      "ok": true,
+      "error": null,
+      "output": {
+        "Ok": {
+          "teamA": "0",
+          "draw": "0",
+          "teamB": "0",
+          "total": "0"
+        }
+      }
+    },
+    "poolsAfterSupport": {
+      "ok": true,
+      "error": null,
+      "output": {
+        "Ok": {
+          "teamA": "1,000,000,000,000",
+          "draw": "0",
+          "teamB": "0",
+          "total": "1,000,000,000,000"
+        }
+      }
+    }
+  },
+  "notes": [
+    "This is a local/dev contracts proof using substrate-contracts-node on ws://portaldot.maxfugui.top/ws.",
+    "It demonstrates the same native-token fee and contract-state evidence pattern required for the PortalDot hackathon submission.",
+    "Mainnet Portaldot deployment is not claimed in this evidence file."
+  ]
+}

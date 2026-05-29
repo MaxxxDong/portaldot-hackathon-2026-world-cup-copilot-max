@@ -1,0 +1,492 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-05-28T14:59:52.648Z",
+  "source": {
+    "provider": "Polymarket Gamma API",
+    "sourceUrl": "https://polymarket.com/event/2026-fifa-world-cup-winner-595",
+    "gammaUrl": "https://gamma-api.polymarket.com/public-search?q=2026%20FIFA%20World%20Cup%20Winner&limit=10",
+    "updatedAt": "2026-05-28T14:59:07.811322Z"
+  },
+  "entries": [
+    {
+      "team": "Spain",
+      "probability": 0.1705,
+      "oddsBps": 58651,
+      "question": "Will Spain win the 2026 FIFA World Cup?",
+      "slug": "will-spain-win-the-2026-fifa-world-cup-963",
+      "volume": 25109830.718410008,
+      "liquidity": 715884.58915,
+      "updatedAt": "2026-05-28T14:51:54.29591Z"
+    },
+    {
+      "team": "France",
+      "probability": 0.1665,
+      "oddsBps": 60060,
+      "question": "Will France win the 2026 FIFA World Cup?",
+      "slug": "will-france-win-the-2026-fifa-world-cup-924",
+      "volume": 31410328.960410923,
+      "liquidity": 830071.14714,
+      "updatedAt": "2026-05-28T14:52:56.934491Z"
+    },
+    {
+      "team": "England",
+      "probability": 0.1115,
+      "oddsBps": 89686,
+      "question": "Will England win the 2026 FIFA World Cup?",
+      "slug": "will-england-win-the-2026-fifa-world-cup-937",
+      "volume": 20699566.674099892,
+      "liquidity": 1458636.75965,
+      "updatedAt": "2026-05-28T14:57:14.108674Z"
+    },
+    {
+      "team": "Portugal",
+      "probability": 0.1035,
+      "oddsBps": 96618,
+      "question": "Will Portugal win the 2026 FIFA World Cup?",
+      "slug": "will-portugal-win-the-2026-fifa-world-cup-912",
+      "volume": 25000608.188325685,
+      "liquidity": 788492.87568,
+      "updatedAt": "2026-05-28T14:55:35.191725Z"
+    },
+    {
+      "team": "Brazil",
+      "probability": 0.0935,
+      "oddsBps": 106952,
+      "question": "Will Brazil win the 2026 FIFA World Cup?",
+      "slug": "will-brazil-win-the-2026-fifa-world-cup-183",
+      "volume": 22626370.193426102,
+      "liquidity": 1419338.68371,
+      "updatedAt": "2026-05-28T14:52:54.998912Z"
+    },
+    {
+      "team": "Argentina",
+      "probability": 0.0835,
+      "oddsBps": 119760,
+      "question": "Will Argentina win the 2026 FIFA World Cup?",
+      "slug": "will-argentina-win-the-2026-fifa-world-cup-245",
+      "volume": 22334625.97814391,
+      "liquidity": 1101706.1523,
+      "updatedAt": "2026-05-28T14:51:53.881314Z"
+    },
+    {
+      "team": "Germany",
+      "probability": 0.0515,
+      "oddsBps": 194175,
+      "question": "Will Germany win the 2026 FIFA World Cup?",
+      "slug": "will-germany-win-the-2026-fifa-world-cup-467",
+      "volume": 21174373.85233674,
+      "liquidity": 888430.38323,
+      "updatedAt": "2026-05-28T14:53:10.502202Z"
+    },
+    {
+      "team": "Netherlands",
+      "probability": 0.0375,
+      "oddsBps": 266667,
+      "question": "Will Netherlands win the 2026 FIFA World Cup?",
+      "slug": "will-netherlands-win-the-2026-fifa-world-cup-739",
+      "volume": 24003125.248750485,
+      "liquidity": 564446.32327,
+      "updatedAt": "2026-05-28T14:53:05.589624Z"
+    },
+    {
+      "team": "Norway",
+      "probability": 0.0285,
+      "oddsBps": 350877,
+      "question": "Will Norway win the 2026 FIFA World Cup?",
+      "slug": "will-norway-win-the-2026-fifa-world-cup-893",
+      "volume": 25512617.143075556,
+      "liquidity": 964817.65012,
+      "updatedAt": "2026-05-28T14:56:03.575443Z"
+    },
+    {
+      "team": "Japan",
+      "probability": 0.0185,
+      "oddsBps": 540541,
+      "question": "Will Japan win the 2026 FIFA World Cup?",
+      "slug": "will-japan-win-the-2026-fifa-world-cup-112",
+      "volume": 27101425.63176321,
+      "liquidity": 536281.02764,
+      "updatedAt": "2026-05-28T14:55:55.095598Z"
+    },
+    {
+      "team": "Colombia",
+      "probability": 0.0175,
+      "oddsBps": 571429,
+      "question": "Will Colombia win the 2026 FIFA World Cup?",
+      "slug": "will-colombia-win-the-2026-fifa-world-cup-734",
+      "volume": 20910984.2791546,
+      "liquidity": 5428503.15607,
+      "updatedAt": "2026-05-28T14:55:51.177993Z"
+    },
+    {
+      "team": "Belgium",
+      "probability": 0.0175,
+      "oddsBps": 571429,
+      "question": "Will Belgium win the 2026 FIFA World Cup?",
+      "slug": "will-belgium-win-the-2026-fifa-world-cup-358",
+      "volume": 20884003.531592347,
+      "liquidity": 3835805.73692,
+      "updatedAt": "2026-05-28T14:53:47.856022Z"
+    },
+    {
+      "team": "Morocco",
+      "probability": 0.0145,
+      "oddsBps": 689655,
+      "question": "Will Morocco win the 2026 FIFA World Cup?",
+      "slug": "will-morocco-win-the-2026-fifa-world-cup-464",
+      "volume": 26889890.76876091,
+      "liquidity": 2603418.11237,
+      "updatedAt": "2026-05-28T14:57:20.134129Z"
+    },
+    {
+      "team": "Switzerland",
+      "probability": 0.0115,
+      "oddsBps": 869565,
+      "question": "Will Switzerland win the 2026 FIFA World Cup?",
+      "slug": "will-switzerland-win-the-2026-fifa-world-cup",
+      "volume": 23055520.325916503,
+      "liquidity": 1069239.88529,
+      "updatedAt": "2026-05-28T14:53:54.189638Z"
+    },
+    {
+      "team": "United States",
+      "probability": 0.0115,
+      "oddsBps": 869565,
+      "question": "Will USA win the 2026 FIFA World Cup?",
+      "slug": "will-usa-win-the-2026-fifa-world-cup-467",
+      "volume": 39614930.06965307,
+      "liquidity": 5947512.34452,
+      "updatedAt": "2026-05-28T14:54:17.42621Z"
+    },
+    {
+      "team": "Uruguay",
+      "probability": 0.0105,
+      "oddsBps": 952381,
+      "question": "Will Uruguay win the 2026 FIFA World Cup?",
+      "slug": "will-uruguay-win-the-2026-fifa-world-cup-932",
+      "volume": 21798267.434645705,
+      "liquidity": 6909829.29719,
+      "updatedAt": "2026-05-28T14:53:00.268043Z"
+    },
+    {
+      "team": "Mexico",
+      "probability": 0.0105,
+      "oddsBps": 952381,
+      "question": "Will Mexico win the 2026 FIFA World Cup?",
+      "slug": "will-mexico-win-the-2026-fifa-world-cup-529",
+      "volume": 25620762.27447773,
+      "liquidity": 2698433.6074,
+      "updatedAt": "2026-05-28T14:51:47.983087Z"
+    },
+    {
+      "team": "Ecuador",
+      "probability": 0.0085,
+      "oddsBps": 1176471,
+      "question": "Will Ecuador win the 2026 FIFA World Cup?",
+      "slug": "will-ecuador-win-the-2026-fifa-world-cup-986",
+      "volume": 28576746.897174817,
+      "liquidity": 4310360.61677,
+      "updatedAt": "2026-05-28T14:56:05.258801Z"
+    },
+    {
+      "team": "Croatia",
+      "probability": 0.0085,
+      "oddsBps": 1176471,
+      "question": "Will Croatia win the 2026 FIFA World Cup?",
+      "slug": "will-croatia-win-the-2026-fifa-world-cup",
+      "volume": 28437831.862345908,
+      "liquidity": 2513412.17023,
+      "updatedAt": "2026-05-28T14:54:01.057892Z"
+    },
+    {
+      "team": "Turkey",
+      "probability": 0.0075,
+      "oddsBps": 1333333,
+      "question": "Will Turkiye win the 2026 FIFA World Cup?",
+      "slug": "will-turkiye-win-the-2026-fifa-world-cup",
+      "volume": 16585311.015988905,
+      "liquidity": 3397923.48177,
+      "updatedAt": "2026-05-28T14:53:22.734187Z"
+    },
+    {
+      "team": "Senegal",
+      "probability": 0.0065,
+      "oddsBps": 1538462,
+      "question": "Will Senegal win the 2026 FIFA World Cup?",
+      "slug": "will-senegal-win-the-2026-fifa-world-cup",
+      "volume": 23743568.7599748,
+      "liquidity": 5289631.38486,
+      "updatedAt": "2026-05-28T14:55:15.49881Z"
+    },
+    {
+      "team": "Austria",
+      "probability": 0.0055,
+      "oddsBps": 1818182,
+      "question": "Will Austria win the 2026 FIFA World Cup?",
+      "slug": "will-austria-win-the-2026-fifa-world-cup",
+      "volume": 28619098.156625118,
+      "liquidity": 3149222.19682,
+      "updatedAt": "2026-05-28T14:55:13.757817Z"
+    },
+    {
+      "team": "Sweden",
+      "probability": 0.0055,
+      "oddsBps": 1818182,
+      "question": "Will Sweden win the 2026 FIFA World Cup?",
+      "slug": "will-sweden-win-the-2026-fifa-world-cup",
+      "volume": 15276214.929497955,
+      "liquidity": 8129557.39602,
+      "updatedAt": "2026-05-28T14:54:51.038963Z"
+    },
+    {
+      "team": "Canada",
+      "probability": 0.0035,
+      "oddsBps": 2857143,
+      "question": "Will Canada win the 2026 FIFA World Cup?",
+      "slug": "will-canada-win-the-2026-fifa-world-cup-755",
+      "volume": 28882028.7195468,
+      "liquidity": 9225812.53395,
+      "updatedAt": "2026-05-28T14:56:50.264831Z"
+    },
+    {
+      "team": "South Korea",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will South Korea win the 2026 FIFA World Cup?",
+      "slug": "will-south-korea-win-the-2026-fifa-world-cup-485",
+      "volume": 31357405.592489466,
+      "liquidity": 4682510.70083,
+      "updatedAt": "2026-05-28T14:56:58.116102Z"
+    },
+    {
+      "team": "Ghana",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Ghana win the 2026 FIFA World Cup?",
+      "slug": "will-ghana-win-the-2026-fifa-world-cup",
+      "volume": 23732802.989470046,
+      "liquidity": 9628599.51325,
+      "updatedAt": "2026-05-28T14:55:28.041237Z"
+    },
+    {
+      "team": "Bosnia-Herzegovina",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Bosnia-Herzegovina win the 2026 FIFA World Cup?",
+      "slug": "will-bosnia-herzegovina-win-the-2026-fifa-world-cup",
+      "volume": 13388031.471660635,
+      "liquidity": 10341248.77971,
+      "updatedAt": "2026-05-28T14:55:38.636099Z"
+    },
+    {
+      "team": "Paraguay",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Paraguay win the 2026 FIFA World Cup?",
+      "slug": "will-paraguay-win-the-2026-fifa-world-cup-967",
+      "volume": 25472844.227418765,
+      "liquidity": 7111517.28901,
+      "updatedAt": "2026-05-28T14:57:21.078554Z"
+    },
+    {
+      "team": "Scotland",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Scotland win the 2026 FIFA World Cup?",
+      "slug": "will-scotland-win-the-2026-fifa-world-cup",
+      "volume": 28118991.22745682,
+      "liquidity": 8849243.29015,
+      "updatedAt": "2026-05-28T14:51:35.794031Z"
+    },
+    {
+      "team": "Ivory Coast",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Ivory Coast win the 2026 FIFA World Cup?",
+      "slug": "will-ivory-coast-win-the-2026-fifa-world-cup",
+      "volume": 31276032.948950365,
+      "liquidity": 4637852.28659,
+      "updatedAt": "2026-05-28T14:57:27.793413Z"
+    },
+    {
+      "team": "Czechia",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Czechia win the 2026 FIFA World Cup?",
+      "slug": "will-czechia-win-the-2026-fifa-world-cup",
+      "volume": 11835565.553076385,
+      "liquidity": 8158508.39449,
+      "updatedAt": "2026-05-28T14:53:21.28636Z"
+    },
+    {
+      "team": "Egypt",
+      "probability": 0.0025,
+      "oddsBps": 4000000,
+      "question": "Will Egypt win the 2026 FIFA World Cup?",
+      "slug": "will-egypt-win-the-2026-fifa-world-cup",
+      "volume": 29425470.859663993,
+      "liquidity": 8091373.62059,
+      "updatedAt": "2026-05-28T14:55:45.259977Z"
+    },
+    {
+      "team": "Iran",
+      "probability": 0.0015,
+      "oddsBps": 6666667,
+      "question": "Will Iran win the 2026 FIFA World Cup?",
+      "slug": "will-iran-win-the-2026-fifa-world-cup-788",
+      "volume": 31488859.375790138,
+      "liquidity": 6083192.14486,
+      "updatedAt": "2026-05-28T14:52:49.420112Z"
+    },
+    {
+      "team": "Algeria",
+      "probability": 0.0015,
+      "oddsBps": 6666667,
+      "question": "Will Algeria win the 2026 FIFA World Cup?",
+      "slug": "will-algeria-win-the-2026-fifa-world-cup",
+      "volume": 26243968.610215317,
+      "liquidity": 9622176.8762,
+      "updatedAt": "2026-05-28T14:56:10.141489Z"
+    },
+    {
+      "team": "Tunisia",
+      "probability": 0.0015,
+      "oddsBps": 6666667,
+      "question": "Will Tunisia win the 2026 FIFA World Cup?",
+      "slug": "will-tunisia-win-the-2026-fifa-world-cup-165",
+      "volume": 27287086.071685962,
+      "liquidity": 10362990.25915,
+      "updatedAt": "2026-05-28T14:55:48.350139Z"
+    },
+    {
+      "team": "Australia",
+      "probability": 0.0015,
+      "oddsBps": 6666667,
+      "question": "Will Australia win the 2026 FIFA World Cup?",
+      "slug": "will-australia-win-the-2026-fifa-world-cup-816",
+      "volume": 28614744.34556779,
+      "liquidity": 9184495.30261,
+      "updatedAt": "2026-05-28T14:54:31.134687Z"
+    },
+    {
+      "team": "New Zealand",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will New Zealand win the 2026 FIFA World Cup?",
+      "slug": "will-new-zealand-win-the-2026-fifa-world-cup-635",
+      "volume": 35029989.290645175,
+      "liquidity": 9836686.17246,
+      "updatedAt": "2026-05-28T14:56:27.695617Z"
+    },
+    {
+      "team": "Haiti",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Haiti win the 2026 FIFA World Cup?",
+      "slug": "will-haiti-win-the-2026-fifa-world-cup",
+      "volume": 20017693.57882009,
+      "liquidity": 10448281.15284,
+      "updatedAt": "2026-05-28T14:57:16.772343Z"
+    },
+    {
+      "team": "Jordan",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Jordan win the 2026 FIFA World Cup?",
+      "slug": "will-jordan-win-the-2026-fifa-world-cup-233",
+      "volume": 30345638.03188278,
+      "liquidity": 10224478.22136,
+      "updatedAt": "2026-05-28T14:54:34.993872Z"
+    },
+    {
+      "team": "Curaçao",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Curaçao win the 2026 FIFA World Cup?",
+      "slug": "will-curaao-win-the-2026-fifa-world-cup",
+      "volume": 40270487.33691622,
+      "liquidity": 9973407.48819,
+      "updatedAt": "2026-05-28T14:53:35.499693Z"
+    },
+    {
+      "team": "Uzbekistan",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Uzbekistan win the 2026 FIFA World Cup?",
+      "slug": "will-uzbekistan-win-the-2026-fifa-world-cup-773",
+      "volume": 45654351.44141759,
+      "liquidity": 8079451.29082,
+      "updatedAt": "2026-05-28T14:57:23.387978Z"
+    },
+    {
+      "team": "Panama",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Panama win the 2026 FIFA World Cup?",
+      "slug": "will-team-z-win-the-2026-fifa-world-cup-316",
+      "volume": 17422976.46575688,
+      "liquidity": 10649818.63787,
+      "updatedAt": "2026-05-28T14:57:02.554517Z"
+    },
+    {
+      "team": "Iraq",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Iraq win the 2026 FIFA World Cup?",
+      "slug": "will-iraq-win-the-2026-fifa-world-cup",
+      "volume": 16409405.148710929,
+      "liquidity": 10595660.96331,
+      "updatedAt": "2026-05-28T14:53:48.653764Z"
+    },
+    {
+      "team": "South Africa",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will South Africa win the 2026 FIFA World Cup?",
+      "slug": "will-south-africa-win-the-2026-fifa-world-cup",
+      "volume": 31367080.44789426,
+      "liquidity": 9152254.3926,
+      "updatedAt": "2026-05-28T14:55:48.32763Z"
+    },
+    {
+      "team": "DR Congo",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Congo DR win the 2026 FIFA World Cup?",
+      "slug": "will-congo-dr-win-the-2026-fifa-world-cup",
+      "volume": 23262973.71078797,
+      "liquidity": 4638573.85925,
+      "updatedAt": "2026-05-28T14:56:00.593868Z"
+    },
+    {
+      "team": "Cape Verde",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Cape Verde win the 2026 FIFA World Cup?",
+      "slug": "will-cape-verde-win-the-2026-fifa-world-cup",
+      "volume": 27409968.33516404,
+      "liquidity": 10349961.96379,
+      "updatedAt": "2026-05-28T14:55:28.255968Z"
+    },
+    {
+      "team": "Qatar",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Qatar win the 2026 FIFA World Cup?",
+      "slug": "will-qatar-win-the-2026-fifa-world-cup",
+      "volume": 29158782.34633185,
+      "liquidity": 10335742.17573,
+      "updatedAt": "2026-05-28T14:56:02.603609Z"
+    },
+    {
+      "team": "Saudi Arabia",
+      "probability": 0.0005,
+      "oddsBps": 20000000,
+      "question": "Will Saudi Arabia win the 2026 FIFA World Cup?",
+      "slug": "will-saudi-arabia-win-the-2026-fifa-world-cup",
+      "volume": 32191627.343883723,
+      "liquidity": 9429326.85622,
+      "updatedAt": "2026-05-28T14:56:09.834876Z"
+    }
+  ]
+}

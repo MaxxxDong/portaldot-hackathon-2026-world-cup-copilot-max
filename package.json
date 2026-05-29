@@ -1,0 +1,26 @@
+{
+  "name": "world-cup-portaldot-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lightweight Chrome AI match copilot with a Portaldot World Cup fan-signal dapp.",
+  "license": "CC-BY-NC-SA-4.0",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "build:reference-data": "node scripts/build-reference-data.mjs",
+    "export:portaldot-registry": "node scripts/export-portaldot-registry.mjs",
+    "smoke:portaldot": "node scripts/portaldot-smoke.mjs",
+    "proof:portaldot": "node scripts/portaldot-devchain-proof.mjs",
+    "dev:web": "npm run dev --workspace apps/web",
+    "build:web": "npm run build --workspace apps/web",
+    "lint:extension": "npm --prefix apps/extension run lint",
+    "test:extension": "npm --prefix apps/extension test",
+    "build:extension": "npm --prefix apps/extension run build",
+    "check:extension": "node scripts/check-extension.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
